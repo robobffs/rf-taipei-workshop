@@ -1,0 +1,70 @@
+# Dependencies / 套件依賴
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment / 環境設定（絕對不要提交這些！/ NEVER commit these!）
+.env
+.env.local
+.env.*.local
+*.env
+.envrc
+
+# API Keys / API 金鑰
+.secrets
+secrets.json
+credentials.json
+service-account.json
+api_keys.txt
+
+# OS files / 系統檔案
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V*
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor files / 編輯器檔案
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Python virtual environments / Python 虛擬環境
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# Build output / 建置輸出
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Test files / 測試輸出（保留測試資料，忽略輸出）
+# Keep: sample-data/
+# Ignore generated outputs in my-builds/ that are data files
+my-builds/*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files / 暫存檔
+*.tmp
+*.bak
+*.backup
+temp/
+tmp/
